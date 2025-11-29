@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Card Training</title>
+    
+    <!-- PWA META TAGS -->
+    <meta name="theme-color" content="#667eea">
+    <meta name="description" content="Resmi Sağlık Kartı Eğitim Portalı - Riyad Belediyesi Onaylı">
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- iOS DESTEK -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Health Training">
+    <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiM2NjdlZWEiLz4KPHRleHQgeD0iOTYiIHk9IjExMCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjcwIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+uqzwvdGV4dD4KPC9zdmc+">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .info-btn {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #667eea;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            z-index: 1000;
+        }
+        
+        .info-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 400px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .auto-close-timer {
+            position: absolute;
+            top: -30px;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: #e0e0e0;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+        
+        .timer-progress {
+            height: 100%;
+            background: #667eea;
+            width: 100%;
+            animation: countdown 3s linear forwards;
+        }
+        
+        @keyframes countdown {
+            from { width: 100%; }
+            to { width: 0%; }
+        }
+        
+        .language-screen {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .panel-title {
+            color: #333;
+            margin-bottom: 5px;
+            font-size: 1.8em;
+        }
+        
+        .welcome-text {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        .language-buttons {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            max-width: 300px;
+            margin: 0 auto;
+        }
+        
+        .lang-btn {
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1.1em;
+        }
+        
+        .lang-btn:hover {
+            border-color: #667eea;
+            background: #f8f9ff;
+            transform: translateY(-2px);
+        }
+        
+        .main-menu {
+            padding: 50px 20px 30px;
+            display: none;
+        }
+        
+        .menu-title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+            font-size: 1.5em;
+        }
+        
+        .menu-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .menu-btn {
+            padding: 20px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .menu-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .test-selection {
+            padding: 50px 20px 30px;
+            display: none;
+        }
+        
+        .test-btn {
+            padding: 25px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            font-size: 1.3em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .test-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        
+        .education-screen {
+            padding: 50px 20px 30px;
+            display: none;
+        }
+        
+        .education-topic {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .question-screen {
+            padding: 50px 20px 20px;
+            display: none;
+        }
+        
+        .progress-bar {
+            height: 6px;
+            background: #e0e0e0;
+            border-radius: 3px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        
+        .progress {
+            height: 100%;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+        
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        
+        .question-text {
+            font-size: 1.3em;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+        
+        .options-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+        
+        .option-btn {
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            background: white;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.3s ease;
+        }
+        
+        .option-btn:hover {
+            border-color: #667eea;
+            background: #f8f9ff;
+        }
+        
+        .option-btn.selected {
+            border-color: #667eea;
+            background: #667eea;
+            color: white;
+        }
+        
+        .navigation-buttons {
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .nav-btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            background: #667eea;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-btn:hover:not(:disabled) {
+            background: #5a6fd8;
+            transform: translateY(-2px);
+        }
+        
+        .nav-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+        
+        .result-screen {
+            padding: 30px 20px;
+            display: none;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+        
+        .result-header {
+            text-align: center;
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+        }
+        
+        .result-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        
+        .result-title {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+        
+        .result-score {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .result-percentage {
+            font-size: 2em;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        
+        .gecti {
+            background: linear-gradient(135deg, #28a745, #20c997);
+        }
+        
+        .kaldi {
+            background: linear-gradient(135deg, #dc3545, #fd7e14);
+        }
+        
+        .stats-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .stat-box {
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .stat-correct {
+            background: linear-gradient(135deg, #28a745, #20c997);
+        }
+        
+        .stat-wrong {
+            background: linear-gradient(135deg, #dc3545, #fd7e14);
+        }
+        
+        .wrong-questions-section {
+            margin: 25px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #dc3545;
+        }
+        
+        .wrong-question-item {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid #dc3545;
+        }
+        
+        .correct-question-item {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid #28a745;
+        }
+        
+        .question-comparison {
+            margin-top: 10px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+        
+        .answer-feedback {
+            display: flex;
+            align-items: center;
+            margin: 5px 0;
+            padding: 5px;
+            border-radius: 4px;
+        }
+        
+        .feedback-correct {
+            background: #d4edda;
+            color: #155724;
+        }
+        
+        .feedback-wrong {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        
+        .feedback-icon {
+            margin-right: 8px;
+            font-size: 1.2em;
+        }
+        
+        .action-buttons {
+            margin-top: 25px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .action-btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            background: #667eea;
+            color: white;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s ease;
+            flex: 1;
+            min-width: 140px;
+            text-align: center;
+        }
+        
+        .action-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .retry-btn {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+        }
+
+        .menu-btn-result {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .back-btn {
+            background: #6c757d;
+            margin-top: 15px;
+        }
+        
+        .back-btn:hover {
+            background: #5a6268;
+        }
+
+        .admin-panel {
+            padding: 50px 20px 30px;
+            display: none;
+        }
+
+        .admin-form {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .admin-form input, .admin-form select, .admin-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .error-message {
+            background: #ffebee;
+            color: #c62828;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            border-left: 4px solid #c62828;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+
+        .section-title {
+            font-size: 1.3em;
+            margin: 20px 0 15px 0;
+            color: #333;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 5px;
+        }
+
+        /* PWA Splash Screen */
+        @media all and (display-mode: standalone) {
+            .splash-screen {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                z-index: 9999;
+                flex-direction: column;
+            }
+            
+            .splash-icon {
+                font-size: 80px;
+                margin-bottom: 20px;
+                animation: bounce 1s infinite alternate;
+            }
+            
+            .splash-text {
+                color: white;
+                font-size: 24px;
+                font-weight: bold;
+            }
+            
+            @keyframes bounce {
+                from { transform: translateY(0px); }
+                to { transform: translateY(-20px); }
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Splash Screen for PWA -->
+    <div class="splash-screen" id="splashScreen">
+        <div class="splash-icon">👨‍🏫</div>
+        <div class="splash-text">Health Card Training</div>
+    </div>
+
+    <div class="container">
+        <button class="info-btn" id="infoButton" onclick="showInfo()">i</button>
+
+        <div class="info-modal" id="infoModal">
+            <div class="modal-content">
+                <div class="auto-close-timer">
+                    <div class="timer-progress"></div>
+                </div>
+                <h3 id="infoTitle">Health Card Training</h3>
+                <p><strong id="infoDeveloper">Resmi Eğitim Portalı</strong></p>
+                <p style="margin-top: 10px; font-size: 0.9em; color: #666;">
+                     Health card training and exam preparation platform
+Prepared by: Hasan Ihsan PARLAR
+                </p>
+            </div>
+        </div>
+        
+        <div class="language-screen" id="languageScreen">
+            <div class="logo">👨‍🏫</div>
+            <h1 class="panel-title">Health Card Training</h1>
+            <p class="welcome-text">Select your language</p>
+            
+            <div class="language-buttons">
+                <button class="lang-btn" onclick="selectLanguage('tr')">🇹🇷 Türkçe</button>
+                <button class="lang-btn" onclick="selectLanguage('bn')">🇧🇩 Bangladesh</button>
+                <button class="lang-btn" onclick="selectLanguage('ur')">🇵🇰 Urdu</button>
+                <button class="lang-btn" onclick="selectLanguage('hi')">🇮🇳 India</button>
+            </div>
+        </div>
+        
+        <div class="main-menu" id="mainMenu">
+            <h2 class="menu-title" id="mainMenuTitle">Training Panel</h2>
+            <div class="menu-buttons">
+                <button class="menu-btn" onclick="showEducation('hijyen')" id="hijyenBtn">🧼 Kişisel Hijyen ve Temizlik</button>
+                <button class="menu-btn" onclick="showEducation('gida_guvenligi_isg')" id="gidaGuvenligiBtn">🍽️ Gıda Güvenliği ve İSG</button>
+                <button class="menu-btn" onclick="showTestSelection()" id="testBtn">🎯 Start Test</button>
+            </div>
+            <button class="nav-btn back-btn" onclick="showLanguageScreen()" style="margin-top: 20px;">
+                ← <span id="backText">Back</span>
+            </button>
+        </div>
+
+        <div class="education-screen" id="educationScreen">
+            <h2 class="menu-title" id="educationTitle">Training</h2>
+            <div class="education-topics" id="educationTopics">
+                <!-- Eğitim konuları buraya eklenecek -->
+            </div>
+            <button class="nav-btn back-btn" onclick="showMainMenu()" style="margin-top: 20px;">
+                ← <span id="backTextEgitim">Back</span>
+            </button>
+        </div>
+        
+        <div class="test-selection" id="testSelection">
+            <h2 class="menu-title" id="testSelectionTitle">Select Test</h2>
+            <button class="test-btn" onclick="startTest(1)">
+                🧪 TEST 1
+            </button>
+            <button class="test-btn" onclick="startTest(2)">
+                🔬 TEST 2
+            </button>
+            <button class="nav-btn back-btn" onclick="showMainMenu()" style="margin-top: 20px;">
+                ← <span id="backTextTest">Back</span>
+            </button>
+        </div>
+        
+        <div class="question-screen" id="questionScreen">
+            <div class="progress-bar">
+                <div class="progress" id="progressBar"></div>
+            </div>
+            
+            <div class="question-header">
+                <span id="questionNumber">Question 1/50</span>
+            </div>
+            
+            <div class="question-text" id="questionText">
+                Loading question...
+            </div>
+            
+            <div class="options-container" id="optionsContainer">
+                <!-- Seçenekler JavaScript ile eklenecek -->
+            </div>
+            
+            <div class="navigation-buttons">
+                <button class="nav-btn" id="prevBtn" onclick="previousQuestion()" disabled>
+                    ← <span id="prevText">Previous</span>
+                </button>
+                <button class="nav-btn" id="nextBtn" onclick="nextQuestion()">
+                    <span id="nextText">Next</span> →
+                </button>
+            </div>
+        </div>
+        
+        <div class="result-screen" id="resultScreen">
+            <div class="result-header" id="resultHeader">
+                <div class="result-icon" id="resultIcon">🎉</div>
+                <h2 class="result-title" id="resultTitle">Congratulations!</h2>
+                <div class="result-score" id="resultScore">45/50</div>
+                <div class="result-percentage" id="resultPercentage">90%</div>
+                <p id="resultMessage">You passed the test successfully!</p>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-box stat-correct">
+                    <div style="font-size: 1.5em;">✅</div>
+                    <div id="correctCount">0</div>
+                    <div>Doğru Sayısı</div>
+                </div>
+                <div class="stat-box stat-wrong">
+                    <div style="font-size: 1.5em;">❌</div>
+                    <div id="wrongCount">0</div>
+                    <div>Yanlış Sayısı</div>
+                </div>
+            </div>
+
+            <div class="wrong-questions-section" id="wrongQuestionsSection" style="display: none;">
+                <h3 class="section-title">📝 Yanlış Yapılan Sorular</h3>
+                <div id="wrongQuestionsList">
+                    <!-- Yanlış sorular buraya eklenecek -->
+                </div>
+            </div>
+
+            <div class="wrong-questions-section" style="background: #f8f9fa; border-left-color: #28a745; display: none;" id="correctQuestionsSection">
+                <h3 class="section-title">✅ Doğru Yapılan Sorular</h3>
+                <div id="correctQuestionsList">
+                    <!-- Doğru sorular buraya eklenecek -->
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="action-btn retry-btn" onclick="restartTest()" id="retryBtn">
+                    📊 Tekrar Deneme
+                </button>
+                <button class="action-btn menu-btn-result" onclick="showTestSelection()" id="testSelectionBtn">
+                    🧪 Test Seçimi
+                </button>
+                <button class="action-btn menu-btn-result" onclick="showMainMenu()" id="menuBtn">
+                    🏠 Ana Menü
+                </button>
+            </div>
+        </div>
+
+        <div class="admin-panel" id="adminPanel">
+            <h2 class="menu-title" id="adminTitle">Admin Panel</h2>
+            <div class="admin-form">
+                <h3 id="adminContentTitle">Content Upload</h3>
+                <select id="contentLanguage">
+                    <option value="tr">Türkçe</option>
+                    <option value="bn">Bangladesh</option>
+                    <option value="ur">Urdu</option>
+                    <option value="hi">India</option>
+                </select>
+                
+                <select id="contentType">
+                    <option value="test1">Test 1 Questions</option>
+                    <option value="test2">Test 2 Questions</option>
+                    <option value="hijyen">Hijyen Eğitimi</option>
+                    <option value="gida_guvenligi_isg">Gıda Güvenliği ve İSG</option>
+                </select>
+                
+                <textarea id="contentData" placeholder="JSON formatında içerik..." 
+                         style="width: 100%; height: 200px; margin: 10px 0;"></textarea>
+                
+                <button onclick="saveContent()" class="nav-btn" id="saveContentBtn">Save Content</button>
+                <button onclick="showMainMenu()" class="back-btn" id="adminBackBtn">Back to Main Menu</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(function(registration) {
+                        console.log('ServiceWorker registration successful');
+                    })
+                    .catch(function(error) {
+                        console.log('ServiceWorker registration failed: ', error);
+                    });
+            });
+        }
+
+        // Hide splash screen after load
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('splashScreen').style.display = 'none';
+            }, 2000);
+        });
+
+        const translations = {
+            tr: {
+                panelTitle: "Sağlık Kartı Eğitimi",
+                welcome: "Dilinizi seçiniz",
+                mainMenu: "Eğitim Paneli",
+                hijyenBtn: "🧼 Kişisel Hijyen ve Temizlik",
+                gidaGuvenligiBtn: "🍽️ Gıda Güvenliği ve İSG",
+                test: "🎯 Teste Başla",
+                testSelection: "Test Seçiniz",
+                back: "Geri",
+                prev: "Önceki",
+                next: "Sonraki",
+                finish: "Bitir",
+                retry: "📊 Tekrar Dene",
+                menu: "🏠 Ana Menü",
+                congrats: "Tebrikler!",
+                tryAgain: "Tekrar Deneyin",
+                passed: "Tebrikler! Sınavı başarıyla geçtiniz! 🎊",
+                failed: "40 doğru cevap gerekiyor. {{count}} doğru cevaba ihtiyacınız var. Eğitim materyallerini tekrar gözden geçirin.",
+                infoTitle: "Health Card Training",
+                infoDeveloper: "sağlık kartı  Eğitim Portalı",
+                question: "Soru",
+                loading: "Yükleniyor...",
+                adminTitle: "Yönetici Paneli",
+                adminContentTitle: "İçerik Yükleme",
+                saveContent: "İçeriği Kaydet",
+                adminBack: "Ana Menüye Dön",
+                noQuestions: "Bu dil için henüz soru bulunmuyor.",
+                noEducation: "Bu dil için henüz eğitim içeriği bulunmuyor.",
+                loadError: "İçerik yüklenirken hata oluştu. Lütfen tekrar deneyin.",
+                correctAnswers: "Doğru Sayısı",
+                wrongAnswers: "Yanlış Sayısı",
+                wrongQuestions: "Yanlış Yapılan Sorular",
+                correctQuestions: "Doğru Yapılan Sorular",
+                yourAnswer: "Sizin Cevabınız",
+                correctAnswer: "Doğru Cevap",
+                retryTest: "📊 Tekrar Deneme",
+                selectTest: "🧪 Test Seçimi",
+                mainMenuBtn: "🏠 Ana Menü"
+            },
+            bn: {
+                panelTitle: "স্বাস্থ্য কার্ড প্রশিক্ষণ",
+                welcome: "আপনার ভাষা নির্বাচন করুন",
+                mainMenu: "প্রশিক্ষণ প্যানেল",
+                hijyenBtn: "🧼 ব্যক্তিগত স্বাস্থ্যবিধি ও পরিষ্কার-পরিচ্ছন্নতা",
+                gidaGuvenligiBtn: "🍽️ খাদ্য নিরাপত্তা ও কাজের নিরাপত্তা",
+                test: "🎯 পরীক্ষা শুরু করুন",
+                testSelection: "পরীক্ষা নির্বাচন করুন",
+                back: "পিছনে",
+                prev: "পূর্ববর্তী",
+                next: "পরবর্তী",
+                finish: "শেষ",
+                retry: "📊 আবার চেষ্টা করুন",
+                menu: "🏠 প্রধান মেনু",
+                congrats: "অভিনন্দন!",
+                tryAgain: "আবার চেষ্টা করুন",
+                passed: "অভিনন্দন! আপনি সফলভাবে পরীক্ষায় পাস করেছেন! 🎊",
+                failed: "৪০টি সঠিক উত্তর প্রয়োজন। আপনার আরও {{count}}টি সঠিক উত্তর প্রয়োজন। অনুগ্রহ করে আবার প্রশিক্ষণ সামগ্রী পর্যালোচনা করুন।",
+                infoTitle: "Health Card Training",
+                infoDeveloper: "রেজিস্টার্ড ট্রেনিং পোর্টাল",
+                question: "প্রশ্ন",
+                loading: "লোড হচ্ছে...",
+                adminTitle: "অ্যাডমিন প্যানেল",
+                adminContentTitle: "কন্টেন্ট আপলোড",
+                saveContent: "কন্টেন্ট সংরক্ষণ",
+                adminBack: "মূল মেনুতে ফিরে যান",
+                noQuestions: "এই ভাষার জন্য এখনও কোন প্রশ্ন নেই।",
+                noEducation: "এই ভাষার জন্য এখনও কোন প্রশ্ন নেই।",
+                loadError: "কন্টেন্ট লোড করার সময় ত্রুটি হয়েছে। আবার চেষ্টা করুন।",
+                correctAnswers: "সঠিক উত্তর",
+                wrongAnswers: "ভুল উত্তর",
+                wrongQuestions: "ভুল করা প্রশ্ন",
+                correctQuestions: "সঠিক উত্তর দেওয়া প্রশ্ন",
+                yourAnswer: "আপনার উত্তর",
+                correctAnswer: "সঠিক উত্তর",
+                retryTest: "📊 আবার চেষ্টা করুন",
+                selectTest: "🧪 পরীক্ষা নির্বাচন",
+                mainMenuBtn: "🏠 প্রধান মেনু"
+            },
+            ur: {
+                panelTitle: "صحت کا کارڈ تربیت",
+                welcome: "اپنی زبان منتخب کریں",
+                mainMenu: "تربیتی پینل",
+                hijyenBtn: "🧼 ذاتی حفظان صحت اور صفائی",
+                gidaGuvenligiBtn: "🍽️ غذا کی حفاظت اور کام کی حفاظت",
+                test: "🎯 ٹیسٹ شروع کریں",
+                testSelection: "ٹیسٹ منتخب کریں",
+                back: "پیچھے",
+                prev: "پچھلا",
+                next: "اگلا",
+                finish: "ختم",
+                retry: "📊 دوبارہ کوشش کریں",
+                menu: "🏠 مین مینو",
+                congrats: "مبارک ہو!",
+                tryAgain: "دوبارہ کوشش کریں",
+                passed: "مبارک ہو! آپ نے امتحان کامیابی سے پاس کر لیا! 🎊",
+                failed: "40 صحیح جوابات درکار ہیں۔ آپ کو مزید {{count}} صحیح جوابات کی ضرورت ہے۔ براہ کرم تربیتی مواد دوبارہ دیکھیں۔",
+                infoTitle: "Health Card Training",
+                infoDeveloper: "رجسٹرڈ ٹریننگ پورٹل",
+                question: "سوال",
+                loading: "لوڈ ہو رہا ہے...",
+                adminTitle: "ایڈمن پینل",
+                adminContentTitle: "مواد اپ لوڈ",
+                saveContent: "مواد محفوظ کریں",
+                adminBack: "مین مینو پر واپس جائیں",
+                noQuestions: "اس زبان کے لیے ابھی تک کوئی سوالات دستیاب نہیں ہیں۔",
+                noEducation: "اس زبان کے لیے ابھی تک کوئی سوالات دستیاب نıیں ہیں۔",
+                loadError: "مواد لوڈ کرتے وقت خرابی۔ براہ کرم دوبارہ کوشش کریں۔",
+                correctAnswers: "صحیح جوابات",
+                wrongAnswers: "غلط جوابات",
+                wrongQuestions: "غلط کیے گئے سوالات",
+                correctQuestions: "صحیح جواب دیے گئے سوالات",
+                yourAnswer: "آپ کا جواب",
+                correctAnswer: "صحیح جواب",
+                retryTest: "📊 دوبارہ کوشش کریں",
+                selectTest: "🧪 ٹیسٹ منتخب کریں",
+                mainMenuBtn: "🏠 مین مینو"
+            },
+            hi: {
+                panelTitle: "स्वास्थ्य कार्ड प्रशिक्षण",
+                welcome: "अपनी भाषा चुनें",
+                mainMenu: "प्रशिक्षण पैनल",
+                hijyenBtn: "🧼 व्यक्तिगत स्वच्छता और सफाई",
+                gidaGuvenligiBtn: "🍽️ खाद्य सुरक्षा और कार्य सुरक्षा",
+                test: "🎯 परीक्षा शुरू करें",
+                testSelection: "परीक्षा चुनें",
+                back: "वापस",
+                prev: "पिछला",
+                next: "अगला",
+                finish: "समाप्त",
+                retry: "📊 फिर से कोशिश करें",
+                menu: "🏠 मुख्य मेनू",
+                congrats: "बधाई हो!",
+                tryAgain: "फिर से कोशिश करें",
+                passed: "बधाई हो! आपने परीक्षा सफलतापूर्वक पास कर ली! 🎊",
+                failed: "40 सही उत्तर आवश्यक हैं। आपको {{count}} और सही उत्तरों की आवश्यकता है। कृपया प्रशिक्षण सामग्री को फिर से देखें।",
+                infoTitle: "Health Card Training",
+                infoDeveloper: "पंजीकृत प्रशिक्षण पोर्टल",
+                question: "प्रश्न",
+                loading: "लोड हो रहा है...",
+                adminTitle: "व्यवस्थापक पैनल",
+                adminContentTitle: "सामग्री अपलोड",
+                saveContent: "सामग्री सहेजें",
+                adminBack: "मुख्य मेनू पर वापस जाएं",
+                noQuestions: "इस भाषा के लिए अभी तक कोई प्रश्न उपलब्ध नहीं हैं।",
+                noEducation: "इस भाषा के लिए अभी तक कोई प्रश्न उपलब्ध नहीं हैं।",
+                loadError: "सामग्री लोड करते समय त्रुटि। कृपया पुनः प्रयास करें।",
+                correctAnswers: "सही उत्तर",
+                wrongAnswers: "गलत उत्तर",
+                wrongQuestions: "गलत किए गए प्रश्न",
+                correctQuestions: "सही किए गए प्रश्न",
+                yourAnswer: "आपका उत्तर",
+                correctAnswer: "सही उत्तर",
+                retryTest: "📊 फिर से कोशिश करें",
+                selectTest: "🧪 परीक्षा चुनें",
+                mainMenuBtn: "🏠 मुख्य मेनू"
+            }
+        };
+
+        let currentLanguage = 'tr';
+        let currentTest = null;
+        let currentQuestionIndex = 0;
+        let userAnswers = [];
+        let currentQuestions = [];
+        let adminClickCount = 0;
+        let autoCloseTimer = null;
+
+        async function loadData(language, type) {
+            try {
+                let url;
+                if (type.startsWith('test')) {
+                    url = `./data/${language}/${type}.json`;
+                } else {
+                    url = `./education/${language}/${type}.json`;
+                }
+                
+                console.log(`Yükleniyor: ${url}`);
+                
+                const response = await fetch(url);
+                if (!response.ok) {
+                    throw new Error(`HTTP hatası! Durum: ${response.status}`);
+                }
+                const data = await response.json();
+                console.log('Başarıyla yüklendi:', data);
+                return data;
+            } catch (error) {
+                console.error(`Yükleme hatası (${language}/${type}):`, error);
+                return null;
+            }
+        }
+
+        function showInfo() {
+            const modal = document.getElementById('infoModal');
+            modal.style.display = 'flex';
+            
+            const timerProgress = document.querySelector('.timer-progress');
+            timerProgress.style.animation = 'none';
+            setTimeout(() => {
+                timerProgress.style.animation = 'countdown 3s linear forwards';
+            }, 10);
+            
+            clearTimeout(autoCloseTimer);
+            autoCloseTimer = setTimeout(() => {
+                closeInfo();
+            }, 3000);
+        }
+
+        function closeInfo() {
+            document.getElementById('infoModal').style.display = 'none';
+            clearTimeout(autoCloseTimer);
+        }
+
+        function showScreen(screenId) {
+            document.getElementById('languageScreen').style.display = 'none';
+            document.getElementById('mainMenu').style.display = 'none';
+            document.getElementById('educationScreen').style.display = 'none';
+            document.getElementById('testSelection').style.display = 'none';
+            document.getElementById('questionScreen').style.display = 'none';
+            document.getElementById('resultScreen').style.display = 'none';
+            document.getElementById('adminPanel').style.display = 'none';
+            
+            document.getElementById(screenId).style.display = 'block';
+            
+            const infoButton = document.getElementById('infoButton');
+            if (screenId === 'languageScreen') {
+                infoButton.style.display = 'block';
+            } else {
+                infoButton.style.display = 'none';
+            }
+        }
+
+        function showLanguageScreen() {
+            showScreen('languageScreen');
+        }
+
+        function selectLanguage(lang) {
+            currentLanguage = lang;
+            updateAllTexts();
+            showMainMenu();
+        }
+
+        function updateAllTexts() {
+            const t = translations[currentLanguage];
+            
+            if (!t) return;
+            
+            const elements = {
+                'panelTitle': t.panelTitle,
+                'welcomeText': t.welcome,
+                'mainMenuTitle': t.mainMenu,
+                'hijyenBtn': t.hijyenBtn,
+                'gidaGuvenligiBtn': t.gidaGuvenligiBtn,
+                'testBtn': t.test,
+                'backText': t.back,
+                'educationTitle': t.mainMenu,
+                'backTextEgitim': t.back,
+                'testSelectionTitle': t.testSelection,
+                'backTextTest': t.back,
+                'prevText': t.prev,
+                'nextText': t.next,
+                'retryBtn': t.retryTest,
+                'testSelectionBtn': t.selectTest,
+                'menuBtn': t.mainMenuBtn,
+                'infoTitle': t.infoTitle,
+                'infoDeveloper': t.infoDeveloper,
+                'adminTitle': t.adminTitle,
+                'adminContentTitle': t.adminContentTitle,
+                'saveContentBtn': t.saveContent,
+                'adminBackBtn': t.adminBack
+            };
+
+            for (const [id, text] of Object.entries(elements)) {
+                const element = document.getElementById(id);
+                if (element) {
+                    element.textContent = text;
+                }
+            }
+
+            const correctCountLabel = document.querySelector('.stat-correct div:last-child');
+            const wrongCountLabel = document.querySelector('.stat-wrong div:last-child');
+            if (correctCountLabel) correctCountLabel.textContent = t.correctAnswers;
+            if (wrongCountLabel) wrongCountLabel.textContent = t.wrongAnswers;
+
+            const wrongSection = document.querySelector('#wrongQuestionsSection .section-title');
+            const correctSection = document.querySelector('#correctQuestionsSection .section-title');
+            if (wrongSection) wrongSection.textContent = '📝 ' + t.wrongQuestions;
+            if (correctSection) correctSection.textContent = '✅ ' + t.correctQuestions;
+        }
+
+        function showMainMenu() {
+            showScreen('mainMenu');
+        }
+
+        async function showEducation(contentType) {
+            try {
+                const topicsContainer = document.getElementById('educationTopics');
+                topicsContainer.innerHTML = '<div class="loading">' + translations[currentLanguage].loading + '</div>';
+                
+                showScreen('educationScreen');
+                
+                const educationContent = await loadData(currentLanguage, contentType);
+                
+                if (educationContent && typeof educationContent === 'object' && Object.keys(educationContent).length > 0) {
+                    topicsContainer.innerHTML = '';
+                    Object.keys(educationContent).forEach(topicKey => {
+                        const topic = educationContent[topicKey];
+                        const topicElement = document.createElement('div');
+                        topicElement.className = 'education-topic';
+                        topicElement.innerHTML = `
+                            <h3>${topic.baslik || topic.title || 'Başlıksız'}</h3>
+                            <p>${(topic.icerik || topic.content || 'İçerik yok').replace(/\n/g, '<br>')}</p>
+                        `;
+                        topicsContainer.appendChild(topicElement);
+                    });
+                } else {
+                    topicsContainer.innerHTML = `<div class="error-message">${translations[currentLanguage].noEducation}</div>`;
+                }
+                
+            } catch (error) {
+                console.error('Eğitim içeriği yüklenemedi:', error);
+                document.getElementById('educationTopics').innerHTML = 
+                    `<div class="error-message">${translations[currentLanguage].loadError}</div>`;
+            }
+        }
+
+        function showTestSelection() {
+            showScreen('testSelection');
+        }
+
+        async function startTest(testNo) {
+            try {
+                currentTest = testNo;
+                currentQuestionIndex = 0;
+                userAnswers = [];
+                
+                showScreen('questionScreen');
+                document.getElementById('questionText').textContent = translations[currentLanguage].loading;
+                
+                const testData = await loadData(currentLanguage, `test${testNo}`);
+                
+                if (testData && Array.isArray(testData) && testData.length > 0) {
+                    currentQuestions = testData;
+                    loadQuestion();
+                } else {
+                    alert(translations[currentLanguage].noQuestions);
+                    showTestSelection();
+                }
+            } catch (error) {
+                console.error('Test başlatma hatası:', error);
+                alert(translations[currentLanguage].loadError);
+                showTestSelection();
+            }
+        }
+
+        function loadQuestion() {
+            if (!currentQuestions || currentQuestions.length === 0) return;
+            
+            const question = currentQuestions[currentQuestionIndex];
+            const progress = ((currentQuestionIndex + 1) / currentQuestions.length) * 100;
+            const t = translations[currentLanguage];
+            
+            document.getElementById('progressBar').style.width = progress + '%';
+            document.getElementById('questionNumber').textContent = 
+                `${t.question} ${currentQuestionIndex + 1}/${currentQuestions.length}`;
+            
+            document.getElementById('questionText').textContent = question.soru || question.question || 'Soru yüklenemedi';
+            
+            const optionsContainer = document.getElementById('optionsContainer');
+            optionsContainer.innerHTML = '';
+            
+            const secenekler = question.secenekler || question.options || [];
+            secenekler.forEach((secenek, index) => {
+                const btn = document.createElement('button');
+                btn.className = 'option-btn';
+                if (userAnswers[currentQuestionIndex] === secenek.charAt(0)) {
+                    btn.classList.add('selected');
+                }
+                btn.textContent = secenek;
+                btn.onclick = () => selectOption(secenek.charAt(0));
+                optionsContainer.appendChild(btn);
+            });
+            
+            document.getElementById('prevBtn').disabled = currentQuestionIndex === 0;
+            const nextBtn = document.getElementById('nextBtn');
+            nextBtn.textContent = currentQuestionIndex === currentQuestions.length - 1 ? 
+                t.finish + ' →' : t.next + ' →';
+        }
+
+        function selectOption(selectedOption) {
+            userAnswers[currentQuestionIndex] = selectedOption;
+            loadQuestion();
+        }
+
+        function previousQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                loadQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentQuestionIndex < currentQuestions.length - 1) {
+                currentQuestionIndex++;
+                loadQuestion();
+            } else {
+                finishTest();
+            }
+        }
+
+        function finishTest() {
+            let dogruSayisi = 0;
+            let yanlisSorular = [];
+            let dogruSorular = [];
+            
+            currentQuestions.forEach((question, index) => {
+                const dogruCevap = question.dogru || question.correct;
+                const kullaniciCevabi = userAnswers[index];
+                const isCorrect = kullaniciCevabi === dogruCevap;
+                
+                if (isCorrect) {
+                    dogruSayisi++;
+                    dogruSorular.push({
+                        question: question,
+                        index: index,
+                        userAnswer: kullaniciCevabi,
+                        correctAnswer: dogruCevap
+                    });
+                } else {
+                    yanlisSorular.push({
+                        question: question,
+                        index: index,
+                        userAnswer: kullaniciCevabi,
+                        correctAnswer: dogruCevap
+                    });
+                }
+            });
+            
+            const toplamSoru = currentQuestions.length;
+            const puan = dogruSayisi;
+            const yuzdelik = Math.round((dogruSayisi / toplamSoru) * 100);
+            
+            // ✅ 51 sorudan 40 ve üzeri doğru gerekiyor
+            const gectiMi = dogruSayisi >= 40;
+            
+            const t = translations[currentLanguage];
+            
+            document.getElementById('resultIcon').textContent = gectiMi ? '🎉' : '📚';
+            document.getElementById('resultTitle').textContent = gectiMi ? t.congrats : t.tryAgain;
+            document.getElementById('resultScore').textContent = `${puan}/${toplamSoru}`;
+            document.getElementById('resultPercentage').textContent = `${yuzdelik}%`;
+            
+            if (gectiMi) {
+                document.getElementById('resultMessage').textContent = t.passed;
+            } else {
+                const neededCorrect = 40 - dogruSayisi;
+                document.getElementById('resultMessage').textContent = t.failed.replace('{{count}}', neededCorrect);
+            }
+            
+            document.getElementById('correctCount').textContent = dogruSayisi;
+            document.getElementById('wrongCount').textContent = toplamSoru - dogruSayisi;
+            
+            const resultHeader = document.getElementById('resultHeader');
+            resultHeader.className = gectiMi ? 'result-header gecti' : 'result-header kaldi';
+            
+            const wrongQuestionsList = document.getElementById('wrongQuestionsList');
+            const wrongQuestionsSection = document.getElementById('wrongQuestionsSection');
+            
+            if (yanlisSorular.length > 0) {
+                wrongQuestionsSection.style.display = 'block';
+                wrongQuestionsList.innerHTML = '';
+                
+                yanlisSorular.forEach((wrong, i) => {
+                    const wrongItem = document.createElement('div');
+                    wrongItem.className = 'wrong-question-item';
+                    
+                    const secenekler = wrong.question.secenekler || wrong.question.options || [];
+                    const userAnswerText = secenekler.find(opt => opt.charAt(0) === wrong.userAnswer) || wrong.userAnswer;
+                    const correctAnswerText = secenekler.find(opt => opt.charAt(0) === wrong.correctAnswer) || wrong.correctAnswer;
+                    
+                    wrongItem.innerHTML = `
+                        <strong>${t.question} ${wrong.index + 1}:</strong> ${wrong.question.soru || wrong.question.question}
+                        <div class="question-comparison">
+                            <div class="answer-feedback feedback-wrong">
+                                <span class="feedback-icon">❌</span>
+                                <strong>${t.yourAnswer}:</strong> ${userAnswerText}
+                            </div>
+                            <div class="answer-feedback feedback-correct">
+                                <span class="feedback-icon">✅</span>
+                                <strong>${t.correctAnswer}:</strong> ${correctAnswerText}
+                            </div>
+                        </div>
+                    `;
+                    wrongQuestionsList.appendChild(wrongItem);
+                });
+            } else {
+                wrongQuestionsSection.style.display = 'none';
+            }
+            
+            const correctQuestionsList = document.getElementById('correctQuestionsList');
+            const correctQuestionsSection = document.getElementById('correctQuestionsSection');
+            
+            if (dogruSorular.length > 0) {
+                correctQuestionsSection.style.display = 'block';
+                correctQuestionsList.innerHTML = '';
+                
+                dogruSorular.forEach((correct, i) => {
+                    const correctItem = document.createElement('div');
+                    correctItem.className = 'correct-question-item';
+                    
+                    const secenekler = correct.question.secenekler || correct.question.options || [];
+                    const userAnswerText = secenekler.find(opt => opt.charAt(0) === correct.userAnswer) || correct.userAnswer;
+                    
+                    correctItem.innerHTML = `
+                        <strong>${t.question} ${correct.index + 1}:</strong> ${correct.question.soru || correct.question.question}
+                        <div class="question-comparison">
+                            <div class="answer-feedback feedback-correct">
+                                <span class="feedback-icon">✅</span>
+                                <strong>${t.yourAnswer}:</strong> ${userAnswerText}
+                            </div>
+                        </div>
+                    `;
+                    correctQuestionsList.appendChild(correctItem);
+                });
+            } else {
+                correctQuestionsSection.style.display = 'none';
+            }
+            
+            showScreen('resultScreen');
+        }
+
+        function restartTest() {
+            if (currentTest) {
+                startTest(currentTest);
+            }
+        }
+
+        function saveContent() {
+            alert("Bu özellik şu anda JSON dosya sisteminde çalışmıyor. Lütfen JSON dosyalarını doğrudan düzenleyin.");
+        }
+
+        // PWA Installation Prompt
+        let deferredPrompt;
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+        });
+
+        showScreen('languageScreen');
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('infoModal');
+            if (event.target === modal) {
+                closeInfo();
+            }
+        }
+
+        window.addEventListener('error', function(e) {
+            console.error('Global hata:', e.error);
+        });
+
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('panel-title') || 
+                e.target.classList.contains('logo')) {
+                adminClickCount++;
+                if (adminClickCount >= 5) {
+                    showScreen('adminPanel');
+                    adminClickCount = 0;
+                }
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,502 @@
+[
+  {
+    "soru": "Soğutulmuş yiyeceklerin güvenli bir şekilde saklanması için maksimum iç sıcaklık kaç santigrat derece olmalıdır?",
+    "secenekler": [
+      "A) 8°C",
+      "B) 5°C veya daha düşük",
+      "C) 10°C",
+      "D) 15°C"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Dondurulmuş gıdaların güvenli saklanması için uygun sıcaklık kaç santigrat derece veya daha düşük olmalıdır?",
+    "secenekler": [
+      "A) 0°C",
+      "B) -10°C",
+      "C) -18°C veya daha düşük",
+      "D) -5°C"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Yiyecekleri yeniden ısıtırken, güvenli kabul edilebilmesi için en az hangi iç sıcaklığa ulaşılmalıdır?",
+    "secenekler": [
+      "A) 60°C",
+      "B) 70°C",
+      "C) 75°C",
+      "D) 82°C"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Sıcak yiyecekleri servis (sergileme) sırasında güvende tutmak için minimum iç sıcaklık kaç santigrat derece olmalıdır?",
+    "secenekler": [
+      "A) 55°C",
+      "B) 60°C",
+      "C) 63°C veya üzeri",
+      "D) 70°C"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Sıcak yiyeceklerin (örneğin 60°C'den) oda sıcaklığına (20°C'ye) ve ardından 5°C'ye soğutulması için toplamda maksimum ne kadar süre izin verilir?",
+    "secenekler": [
+      "A) Toplam 1 saat",
+      "B) Toplam 2 saat",
+      "C) Toplam 4 saat",
+      "D) Toplam 6 saat"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Salmonella bakterisi en yaygın olarak hangi yiyeceklerde bulunur?",
+    "secenekler": [
+      "A) Pastörize edilmemiş süt",
+      "B) Az pişmiş tavuk ve çiğ yumurta",
+      "C) İyi pişmiş soslar",
+      "D) Konserve sebzeler"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Staphylococcus aureus bakterisi nerede bulunur ve yayılmasını önlemek için en kritik hijyen kuralı nedir?",
+    "secenekler": [
+      "A) Sadece toprakta; yiyecekleri ısıtmak",
+      "B) İnsan derisinde, burun ve boğazda; sık sık sabun ve suyla el yıkamak",
+      "C) Çiğ sebzelerde; sirke ile yıkamak",
+      "D) Sadece deniz ürünlerinde; dondurmak"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Clostridium perfringens bakterisi en çok nerede bulunur ve hangi durumlarda tehlikeli hale gelir?",
+    "secenekler": [
+      "A) Sadece pirinçte; uzun süre sıcakta tutulduğunda",
+      "B) Toprakta ve hayvan dışkısında; yiyecekler **63°C'nin altında** sıcakta tutulduğunda",
+      "C) Sadece taze meyvelerde; yıkanmadığında",
+      "D) Sadece süt ürünlerinde; pastörize edilmediğinde"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Clostridium botulinum, uygunsuz şekilde işlenmiş konserve gıdalarda veya vakumlu paketlenmiş ürünlerde hangi toksini üretir?",
+    "secenekler": [
+      "A) Histamin",
+      "B) Botulinum toksini (nörotoksin)",
+      "C) Enterotoksin",
+      "D) Miotoksin"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Zararlı bakterilerin hızla çoğaldığı sıcaklık aralığı (Tehlike Bölgesi) nedir?",
+    "secenekler": [
+      "A) 0°C ile 5°C arası",
+      "B) 5°C ile 63°C arası",
+      "C) 63°C ile 75°C arası",
+      "D) 75°C üzeri"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Bulaşıkları yıkamak için kullanılan 3 lavabo yönteminde, ilk lavaboda kullanılan deterjanlı suyun sıcaklığı yaklaşık kaç °C olmalıdır?",
+    "secenekler": [
+      "A) Oda sıcaklığı",
+      "B) En az 45°C",
+      "C) 63°C",
+      "D) 75°C"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Bulaşık yıkamada (2 lavabolu yöntemde) kimyasal dezenfeksiyon yerine termal dezenfeksiyon kullanılıyorsa, suyun sıcaklığı ve maruz kalma süresi ne olmalıdır?",
+    "secenekler": [
+      "A) 60°C'de 30 saniye",
+      "B) 75°C'de 30 saniye veya 82°C'de 10 saniye",
+      "C) 50°C'de 1 dakika",
+      "D) 90°C'de 5 saniye"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Etkili bir el yıkama prosedürünün süresi en az kaç saniye olmalıdır?",
+    "secenekler": [
+      "A) 5 saniye",
+      "B) 10 saniye",
+      "C) 20 saniye",
+      "D) 30 saniye"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Gıda alerjisine neden olan ve 'Büyük Sekiz' içinde yer alan temel gıdalardan biri nedir?",
+    "secenekler": [
+      "A) Havuç",
+      "B) Marul",
+      "C) Yer fıstığı",
+      "D) Muz"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "HACCP'nin (Hazard Analysis Critical Control Points) Türkçede tam karşılığı nedir?",
+    "secenekler": [
+      "A) Gıda Kalite Kontrol Programı",
+      "B) Tehlike Analizi ve Kritik Kontrol Noktaları",
+      "C) Sağlık ve Güvenlik Yönetim Sistemi",
+      "D) Temizlik ve Hijyen Denetim Planı"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "HACCP sisteminde **CCP** ne anlama gelir?",
+    "secenekler": [
+      "A) Temizlik Kontrol Prosedürü",
+      "B) Kritik Kontrol Noktası (Critical Control Point)",
+      "C) Kimyasal Kirlilik Planı",
+      "D) Müşteri Şikayet Programı"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "HACCP uygulamasında bir kontrol noktasındaki sapmayı düzeltmek için yapılan işleme ne ad verilir?",
+    "secenekler": [
+      "A) İzleme",
+      "B) Doğrulama",
+      "C) Düzeltici Eylem",
+      "D) Limit Belirleme"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Gıda zehirlenmelerine en sık neden olan bakteri türlerinden biri olan **Salmonella'nın** yayılmasını önlemek için yumurtalar kaç derecede saklanmalıdır?",
+    "secenekler": [
+      "A) Oda sıcaklığında",
+      "B) 10°C altında",
+      "C) 5°C veya daha düşük sıcaklıkta",
+      "D) -18°C'de"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Gıda hazırlama alanında kullanılan kesme tahtaları ve aletler, çiğ et ve kümes hayvanları için kullanıldıktan sonra ne yapılmalıdır?",
+    "secenekler": [
+      "A) Sadece su ile durulanmalıdır.",
+      "B) Hazır yiyecekler için kullanılmaya devam edilmelidir.",
+      "C) Ayrı temizlik gereçleri ile hemen iyice yıkanmalıdır.",
+      "D) Sadece kurumaya bırakılmalıdır."
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Gıda güvenliği yönetim sistemlerinin ilkeleri genellikle hangi bölümde (görseldeki içindekiler tablosuna göre) yer alır?",
+    "secenekler": [
+      "A) Bölüm 7: Gıda İşleyicileri İçin Kişisel Hijyen",
+      "B) Bölüm 9: Gıda İşletmeleri İçin Genel Gereksinimler",
+      "C) Bölüm 10: Gıda Güvenliği Yönetim Sistemi",
+      "D) Bölüm 12: Gıda İşletmelerinde Pratik Beceriler"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Ambalajı şişmiş (gazlanmış) konserve gıdalar hangi riski işaret eder ve ne yapılmalıdır?",
+    "secenekler": [
+      "A) Yüksek şeker içeriği riski; normaldir, kullanılabilir.",
+      "B) Botulizm (Clostridium botulinum) riski; kullanılmamalı ve derhal amire bildirilmelidir.",
+      "C) Düşük tuz içeriği riski; pişirilip kullanılabilir.",
+      "D) Ambalaj hatası riski; tadı kontrol edildikten sonra kullanılabilir."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Kırık bir aydınlatma armatürünün gıda hazırlama alanında yaratabileceği potansiyel tehlike nedir?",
+    "secenekler": [
+      "A) Sadece elektrik kaçağı.",
+      "B) Fiziksel kirlenme (cam kırıkları) tehlikesi.",
+      "C) Sadece estetik sorun.",
+      "D) Sadece gürültü kirliliği."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Gıda hazırlama alanında yara veya kesik oluştuğunda, yarayı kapatmak için kullanılan bandajın tercih edilen rengi nedir?",
+    "secenekler": [
+      "A) Ten rengi",
+      "B) Beyaz",
+      "C) Mavi (Gıda içinde kolayca görülebildiği için)",
+      "D) Şeffaf"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Bakteri üremesini teşvik eden ve yiyeceklerin hızlı soğutulmasını gerektiren, sıcak yiyeceklerin hangi sıcaklığa kadar hızla soğutulması gerekir?",
+    "secenekler": [
+      "A) 63°C'den 30°C'ye",
+      "B) 60°C'den 20°C'ye (ilk aşama) ve 5°C'ye (ikinci aşama)",
+      "C) 75°C'den 10°C'ye",
+      "D) 50°C'den 0°C'ye"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Gıda işletmelerindeki zemin, duvar ve tavanların su geçirmez ve pürüzsüz olmasının temel amacı nedir?",
+    "secenekler": [
+      "A) Estetik görünümü iyileştirmek.",
+      "B) Su hasarını azaltmak.",
+      "C) Kolay temizlenebilir ve dezenfekte edilebilir olmasını sağlamak.",
+      "D) İşletme maliyetlerini düşürmek."
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Gıda depolama sisteminde eski stokların yeni stoklardan önce kullanılmasını sağlayan kural nedir?",
+    "secenekler": [
+      "A) LIFO (Last In First Out)",
+      "B) FIFO (First In First Out)",
+      "C) HIFO (Highest In First Out)",
+      "D) SIFO (Smallest In First Out)"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Bir gıda işletmesinde haşere belirtileri (dışkı, kemirilmiş ambalaj) fark edildiğinde ilk yapılması gereken nedir?",
+    "secenekler": [
+      "A) Kendiniz haşereleri yok etmeye çalışmak.",
+      "B) Sadece etkilenen gıdaları atmak.",
+      "C) Derhal amiri bilgilendirmek.",
+      "D) Haşerenin türünü belirlemeye çalışmak."
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Aşağıdaki kimyasal tehlike işaretlerinden hangisi 'Toksik' (Zehirli) anlamını taşır?",
+    "secenekler": [
+      "A) [attachment_0](attachment) (Yanıcı)",
+      "B) [attachment_1](attachment) (Tahriş edici)",
+      "C) [attachment_2](attachment) (Zehirli)",
+      "D) [attachment_3](attachment) (Çevreye zararlı)"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Ağır nesneleri kaldırırken bel yaralanmalarını önlemek için vücudun hangi kasları kullanılmalıdır?",
+    "secenekler": [
+      "A) Sırt kasları",
+      "B) Omuz kasları",
+      "C) Bacak kasları",
+      "D) Karın kasları"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Kişisel hijyen kurallarına göre, gıda hazırlama sırasında yüzük, saat ve bileklik gibi takılar neden takılmamalıdır?",
+    "secenekler": [
+      "A) Takılar yemeğin lezzetini bozar.",
+      "B) Takılar mikrop barındırabilir ve fiziksel tehlike (gıdaya düşme) oluşturabilir.",
+      "C) Takılar sadece pahalı olduğu için yasaktır.",
+      "D) Takılar sadece çiğ etle çalışırken çıkarılmalıdır."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "El yıkama lavaboları, gıda işleme alanındaki hangi amaç dışı faaliyet için **kullanılmamalıdır**?",
+    "secenekler": [
+      "A) Çalışanın ellerini yıkaması",
+      "B) Yiyecekleri veya aletleri yıkamak",
+      "C) Tırnak temizliği",
+      "D) Sadece su içmek"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "HACCP planındaki kritik limitler (Critical Limits) ne anlama gelir?",
+    "secenekler": [
+      "A) Yiyeceklerin maliyet sınırı.",
+      "B) Bir gıda güvenliği tehlikesini önlemek, ortadan kaldırmak veya kabul edilebilir bir düzeye indirmek için karşılanması gereken maksimum ve/veya minimum değer.",
+      "C) Çalışanların dinlenme süreleri.",
+      "D) İşletmenin günlük üretim hacmi."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Bir HACCP planının 'İzleme' (Monitoring) aşamasında ne yapılır?",
+    "secenekler": [
+      "A) Planın yazılması.",
+      "B) Kritik kontrol noktalarının kritik limitler dahilinde tutulup tutulmadığını gözlemlemek, ölçmek ve kaydetmek.",
+      "C) Çalışanların eğitim seviyelerini kontrol etmek.",
+      "D) Tesisin genel temizliğini yapmak."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Pişirilen yiyeceklerin iç sıcaklığının ölçülmesi hangi HACCP ilkesinin bir örneğidir?",
+    "secenekler": [
+      "A) Tehlike analizi",
+      "B) Kritik Kontrol Noktalarını Belirleme",
+      "C) İzleme",
+      "D) Kayıt tutma"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Kimyasal maddeler, yiyecek hazırlama alanında nerede saklanmalıdır?",
+    "secenekler": [
+      "A) Gıda ürünlerinin hemen üstündeki rafta.",
+      "B) Gıda ürünlerinden ayrı, etiketli, kilitli dolaplarda veya alanlarda.",
+      "C) Yemek pişirme ekipmanlarının yanında.",
+      "D) Temizlik arabasının üzerinde, açıkta."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Gıda güvenliğinde 'çapraz bulaşma' (Cross-Contamination) terimi neyi ifade eder?",
+    "secenekler": [
+      "A) İki farklı gıdanın aynı anda pişirilmesi.",
+      "B) Zararlı mikroorganizmaların bir gıdadan (genellikle çiğ) diğerine (genellikle hazır) transferi.",
+      "C) Aynı gıdanın farklı partilerinin karışması.",
+      "D) Gıdanın sadece kimyasal maddelerle temas etmesi."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Dökülme, çatlak veya yıpranma gibi fiziksel hasarlar, bir gıda işletmesinde hangi yüzeylerde (zemin, duvar, tavan) kabul edilemez?",
+    "secenekler": [
+      "A) Sadece zeminlerde.",
+      "B) Sadece duvarlarda.",
+      "C) Tüm yüzeylerde, çünkü kir ve mikroorganizmalar için bir sığınak oluştururlar.",
+      "D) Sadece tavanlarda."
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Sıcak yiyeceklerin hemen soğutulması gerektiğinde, en hızlı soğutma yöntemi aşağıdakilerden hangisidir?",
+    "secenekler": [
+      "A) Oda sıcaklığında tezgâh üzerinde bırakmak.",
+      "B) Derin bir kapta ve küçük miktarlar halinde buz banyosuna koymak.",
+      "C) Büyük bir tencerede buzdolabına koymak.",
+      "D) Fırında soğutmak."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Haşerelerin (fareler, böcekler vb.) gıda güvenliği açısından oluşturduğu ana risk nedir?",
+    "secenekler": [
+      "A) Sadece maddi hasar.",
+      "B) Gıdaya dışkı, tüy veya fiziksel parçalarla mikrobiyal kirlenme riski.",
+      "C) Sadece kötü koku.",
+      "D) Çalışma alanında dağınıklık."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Kuru gıdaların (pirinç, un vb.) depolanması sırasında yerden ne kadar yükseklikte olmalıdır?",
+    "secenekler": [
+      "A) Doğrudan zeminde.",
+      "B) Zeminden biraz yüksekte (en az 15 cm, işletme standardına göre değişir) ve duvardan uzakta raflarda.",
+      "C) Sadece buzdolabının üstünde.",
+      "D) Pencere kenarında."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Gıda işletmelerinde pencere ve kapılar neden sineklik veya koruyucu önlemlerle donatılmalıdır?",
+    "secenekler": [
+      "A) Sadece ısı yalıtımı için.",
+      "B) Personelin dışarı çıkmasını engellemek için.",
+      "C) Haşerelerin ve zararlıların içeri girmesini önlemek için.",
+      "D) Sadece toz girişini engellemek için."
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Bulaşıkları yıkamak için kullanılan (3 lavabolu sistemde) durulama suyunun sıcaklığı ne olmalıdır?",
+    "secenekler": [
+      "A) Deterjanlı su ile aynı sıcaklıkta.",
+      "B) Sıcak veya ılık su olmalıdır (deterjan kalıntılarını temizlemek için).",
+      "C) Buzlu su olmalıdır.",
+      "D) Her zaman 82°C olmalıdır."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Yıkanmış ve dezenfekte edilmiş ekipmanlar, bir sonraki kullanımdan önce nasıl kurutulmalıdır?",
+    "secenekler": [
+      "A) Temiz bir havlu ile kurulanmalıdır.",
+      "B) Havadar bir alanda kendi kendine kurumaya bırakılmalıdır.",
+      "C) Yerinde bekletilmelidir.",
+      "D) Kirli bir bezle silinmelidir."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Gıda işleyicisinin hasta olması (ateş, ishal, kusma) durumunda ne yapılmalıdır?",
+    "secenekler": [
+      "A) Sadece eldiven takarak çalışmaya devam etmelidir.",
+      "B) Derhal amirini bilgilendirmeli ve işten uzak durmalıdır.",
+      "C) Sadece maske takarak çalışmaya devam etmelidir.",
+      "D) Sadece ağır işlerden kaçınmalıdır."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Bakterilerin en hızlı çoğaldığı sıcaklık aralığı (Tehlike Bölgesi) kaç °C ile kaç °C arasındadır?",
+    "secenekler": [
+      "A) 0°C - 5°C",
+      "B) 5°C - 63°C",
+      "C) 63°C - 75°C",
+      "D) 75°C - 100°C"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "HACCP'nin 7. ve son ilkesi nedir?",
+    "secenekler": [
+      "A) İzleme sistemleri kurmak.",
+      "B) Kritik limitler belirlemek.",
+      "C) Kayıt tutma ve dokümantasyon prosedürleri oluşturmak.",
+      "D) Düzeltici eylemler belirlemek."
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Gıda işletmelerindeki temizlik ve dezenfeksiyonun sıklığı neye göre belirlenir?",
+    "secenekler": [
+      "A) Sadece işletme sahibinin kararına göre.",
+      "B) Risk değerlendirmesine ve temizlik prosedürlerinin yazılı planına göre.",
+      "C) Sadece denetçilerin talebine göre.",
+      "D) Çalışan sayısına göre."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Gıda işletmelerinde kullanılan kimyasal temizleyicilerin ve dezenfektanların, gıdayla temas eden yüzeylerde güvenli olduğundan emin olmak için ne yapılmalıdır?",
+    "secenekler": [
+      "A) Sadece kokuları kontrol edilmelidir.",
+      "B) Gıda sınıfı (food grade) oldukları ve üretici talimatlarına göre kullanıldıkları kontrol edilmelidir.",
+      "C) Sadece ucuz olanları kullanılmalıdır.",
+      "D) Rastgele seçilmelidir."
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Yiyecekleri güvenli bir şekilde pişirmek için, tavuk ve kümes hayvanlarının eti hangi minimum iç sıcaklığa ulaşmalıdır?",
+    "secenekler": [
+      "A) 63°C",
+      "B) 70°C",
+      "C) 75°C",
+      "D) 80°C"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Gıda kaynaklı enfeksiyonları önlemek için en etkili ve temel kişisel hijyen uygulaması nedir?",
+    "secenekler": [
+      "A) Sadece şapka takmak.",
+      "B) Sadece eldiven giymek.",
+      "C) Sık ve doğru el yıkama.",
+      "D) Uzun kollu kıyafetler giymek."
+    ],
+    "dogru": "C"
+  }
+]

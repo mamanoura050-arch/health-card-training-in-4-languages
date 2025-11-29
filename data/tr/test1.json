@@ -1,0 +1,512 @@
+[
+  {
+    "soru": "Doğru el yıkama süresi en az ne kadar olmalıdır?",
+    "secenekler": [
+      "A) 5 saniye",
+      "B) 10 saniye", 
+      "C) 20 saniye",
+      "D) 30 saniye"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "HACCP sisteminin temel prensip sayısı kaçtır?",
+    "secenekler": [
+      "A) 5",
+      "B) 7",
+      "C) 10",
+      "D) 12"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Bakterilerin en hızlı çoğaldığı tehlike bölgesi sıcaklık aralığı nedir?",
+    "secenekler": [
+      "A) 0-5°C",
+      "B) 5-60°C", 
+      "C) 60-75°C",
+      "D) 75-100°C"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Eldiven değiştirme sıklığı ne olmalıdır?",
+    "secenekler": [
+      "A) 15 dakikada bir",
+      "B) 30 dakikada bir",
+      "C) 1 saatte bir", 
+      "D) 2 saatte bir"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Aşağıdakilerden hangisi 8 temel alerjenden biri DEĞİLDİR?",
+    "secenekler": [
+      "A) Süt",
+      "B) Yumurta",
+      "C) Pirinç",
+      "D) Yer fıstığı"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Buzdolabı sıcaklığı ideal olarak kaç °C olmalıdır?",
+    "secenekler": [
+      "A) 0-4°C",
+      "B) 5-10°C",
+      "C) 10-15°C",
+      "D) 15-20°C"
+    ],
+    "dogru": "A"
+  },
+  {
+    "soru": "Pişirme sırasında gıdaların iç sıcaklığı en az kaç °C'ye ulaşmalıdır?",
+    "secenekler": [
+      "A) 60°C",
+      "B) 65°C", 
+      "C) 70°C",
+      "D) 75°C"
+    ],
+    "dogru": "D"
+  },
+  {
+    "soru": "Hangi bakteri pastörize edilmemiş süt ürünlerinde bulunur ve buzdolabı sıcaklığında çoğalabilir?",
+    "secenekler": [
+      "A) Salmonella",
+      "B) Listeria",
+      "C) E. Coli",
+      "D) Campylobacter"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Bulaşık makinesi durulama suyu sıcaklığı kaç °C olmalıdır?",
+    "secenekler": [
+      "A) 60°C",
+      "B) 70°C",
+      "C) 82°C", 
+      "D) 90°C"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Ateşli boğaz ağrısı olan personel en az kaç saat işe gelmemelidir?",
+    "secenekler": [
+      "A) 24 saat",
+      "B) 48 saat", 
+      "C) 72 saat",
+      "D) 1 hafta"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Çamaşır suyu hangi maddeyle karıştırıldığında zehirli gaz oluşur?",
+    "secenekler": [
+      "A) Sirke",
+      "B) Amonyak", 
+      "C) Tuz",
+      "D) Şeker"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Norovirüs kaç kişiye kadar bulaşabilir?",
+    "secenekler": [
+      "A) 10 kişi",
+      "B) 100 kişi", 
+      "C) 500 kişi",
+      "D) 1000 kişi"
+    ],
+    "dogru": "D"
+  },
+  {
+    "soru": "Soğuk zincir kırıldığında gıdalar en fazla kaç saat içinde tüketilmelidir?",
+    "secenekler": [
+      "A) 2 saat",
+      "B) 4 saat", 
+      "C) 6 saat",
+      "D) 8 saat"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Hangi haşere 33 farklı bakteri türü taşıyabilir?",
+    "secenekler": [
+      "A) Karınca",
+      "B) Sinek",
+      "C) Hamam böceği", 
+      "D) Fare"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "İş kazalarının yaklaşık yüzde kaçı güvenli olmayan davranışlardan kaynaklanır?",
+    "secenekler": [
+      "A) %50",
+      "B) %68",
+      "C) %78", 
+      "D) %88"
+    ],
+    "dogru": "D"
+  },
+  {
+    "soru": "Yağ yangınlarında hangi söndürücü KULLANILMAMALIDIR?",
+    "secenekler": [
+      "A) Karbondioksit",
+      "B) Köpük",
+      "C) Su", 
+      "D) Yangın battaniyesi"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Çözdürülmüş gıdalar için hangisi doğrudur?",
+    "secenekler": [
+      "A) Tekrar dondurulabilir",
+      "B) Hemen tüketilmeli", 
+      "C) Oda sıcaklığında bekletilmeli",
+      "D) Güneş altında çözdürülmeli"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "FIFO sistemi ne anlama gelir?",
+    "secenekler": [
+      "A) First In First Out", 
+      "B) Fast In Fast Out",
+      "C) Fresh In Fresh Out", 
+      "D) Food In Food Out"
+    ],
+    "dogru": "A"
+  },
+  {
+    "soru": "Hijyen eğitimi yılda en az kaç kez verilmelidir?",
+    "secenekler": [
+      "A) 6 ayda bir",
+      "B) Yılda 1 kez", 
+      "C) 2 yılda bir",
+      "D) İhtiyaç duyuldukça"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Açık yaralar nasıl kapatılmalıdır?",
+    "secenekler": [
+      "A) Normal bandajla",
+      "B) Su geçirmez bandajla", 
+      "C) Yara bandıyla",
+      "D) Açık bırakılmalı"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Hangi bakteri pişirmeyle ölmez ve toksin oluşturur?",
+    "secenekler": [
+      "A) Salmonella",
+      "B) Staphylococcus aureus", 
+      "C) Listeria",
+      "D) E. Coli"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Çöp kutuları gıda hazırlama alanlarından en az kaç metre uzakta olmalıdır?",
+    "secenekler": [
+      "A) 1 metre",
+      "B) 2 metre",
+      "C) 3 metre", 
+      "D) 5 metre"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Termometre probu gıdanın neresine yerleştirilmelidir?",
+    "secenekler": [
+      "A) En ince kısmına",
+      "B) Yüzeyine",
+      "C) En kalın kısmına", 
+      "D) Kenarına"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "HACCP kayıtları en az ne kadar süre saklanmalıdır?",
+    "secenekler": [
+      "A) 3 ay",
+      "B) 6 ay",
+      "C) 1 yıl", 
+      "D) 2 yıl"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Ağırlık kaldırırken nasıl davranılmalıdır?",
+    "secenekler": [
+      "A) Belden eğilerek",
+      "B) Dizlerden çökerek", 
+      "C) Tek elle kaldırarak",
+      "D) Ani hareketle"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Buz yapımında hangi su kullanılmalıdır?",
+    "secenekler": [
+      "A) Musluk suyu",
+      "B) Temiz su", 
+      "C) Arıtılmış su",
+      "D) Hepsi doğru"
+    ],
+    "dogru": "D"
+  },
+  {
+    "soru": "Konserve kapakları bombeli ise ne yapılmalıdır?",
+    "secenekler": [
+      "A) Tüketilebilir",
+      "B) Kaynatılarak tüketilmeli",
+      "C) Asla tüketilmemeli", 
+      "D) Soğuk tüketilmeli"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "En ölümcül gıda alerjisi hangisidir?",
+    "secenekler": [
+      "A) Süt alerjisi",
+      "B) Yumurta alerjisi", 
+      "C) Yer fıstığı alerjisi",
+      "D) Buğday alerjisi"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Bakteriler tehlike bölgesinde kaç dakikada bir ikiye katlanır?",
+    "secenekler": [
+      "A) 10 dakika",
+      "B) 20 dakika", 
+      "C) 30 dakika",
+      "D) 60 dakika"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "İş kıyafetleri nerede değiştirilmelidir?",
+    "secenekler": [
+      "A) Evde",
+      "B) İş yerinde belirlenen alanda", 
+      "C) Araçta",
+      "D) Her yerde"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Hangi yüzeyler her kullanım sonrası temizlenmelidir?",
+    "secenekler": [
+      "A) Duvarlar",
+      "B) Gıda temas yüzeyleri", 
+      "C) Pencereler",
+      "D) Zeminler"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Üç leğen yönteminde son leğende ne bulunur?",
+    "secenekler": [
+      "A) Deterjanlı su",
+      "B) Durulama suyu",
+      "C) Dezenfektanlı su", 
+      "D) Sıcak su"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Tedarikçiler en az ne sıklıkla denetlenmelidir?",
+    "secenekler": [
+      "A) Ayda bir",
+      "B) Üç ayda bir",
+      "C) Yılda bir", 
+      "D) İki yılda bir"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Kanamalarda ilk müdahale nasıl olmalıdır?",
+    "secenekler": [
+      "A) Temiz eldivenle direkt baskı", 
+      "B) Suyla yıkama",
+      "C) Tentürdiyot sürme",
+      "D) Bandajsız bekletme"
+    ],
+    "dogru": "A"
+  },
+  {
+    "soru": "Hangi çiğ gıdalar en riskli kabul edilir?",
+    "secenekler": [
+      "A) Sebzeler",
+      "B) Meyveler", 
+      "C) Tavuk ve kırmızı et",
+      "D) Ekmek"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Dezenfeksiyondan önce mutlaka ne yapılmalıdır?",
+    "secenekler": [
+      "A) Kurutma",
+      "B) Temizlik", 
+      "C) Durulama",
+      "D) Hiçbiri"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Gıda zehirlenmesi şüphesinde kime bildirim yapılmalıdır?",
+    "secenekler": [
+      "A) Polise",
+      "B) Sağlık müdürlüğüne", 
+      "C) Belediyeye",
+      "D) İtfaiyeye"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Bıçak düşerken ne yapılmalıdır?",
+    "secenekler": [
+      "A) Tutmaya çalışılmalı",
+      "B) Geri çekilmeli", 
+      "C) Ayağınızla durdurmaya çalışın",
+      "D) Bağırarak uyarın"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Yeşil yapraklı sebzelerde en çok dikkat edilmesi gereken yer neresidir?",
+    "secenekler": [
+      "A) Kökleri",
+      "B) Yaprak uçları",
+      "C) Yaprak araları", 
+      "D) Sapları"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Soğutma işleminde gıdalar 60°C'den 21°C'ye kaç saatte soğutulmalıdır?",
+    "secenekler": [
+      "A) 1 saat",
+      "B) 2 saat", 
+      "C) 4 saat",
+      "D) 6 saat"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Hangi kimyasal türü mikroorganizmaları öldürür?",
+    "secenekler": [
+      "A) Deterjan",
+      "B) Dezenfektan", 
+      "C) Sanitizer",
+      "D) Sabun"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "İş ayakkabısında olması gereken özellik nedir?",
+    "secenekler": [
+      "A) Kaymaz taban", 
+      "B) Açık burun",
+      "C) Topuklu",
+      "D) Sandalet tipi"
+    ],
+    "dogru": "A"
+  },
+  {
+    "soru": "Hapşırırken ne yapılmalıdır?",
+    "secenekler": [
+      "A) Yiyeceklere doğru hapşırılmalı",
+      "B) Ellerle ağız kapatılmalı",
+      "C) Yiyeceklerden uzaklaşılmalı", 
+      "D) Hiçbiri"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Hangi virüs en yaygın gıda kaynaklı virüstür?",
+    "secenekler": [
+      "A) Hepatit A",
+      "B) Norovirüs", 
+      "C) Grip virüsü",
+      "D) Coronavirüs"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "Dondurulmuş gıdalar hangi sıcaklıkta saklanmalıdır?",
+    "secenekler": [
+      "A) 0°C",
+      "B) -5°C",
+      "C) -18°C", 
+      "D) -25°C"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Temizlik ve dezenfeksiyon arasındaki temel fark nedir?",
+    "secenekler": [
+      "A) Temizlik görünür kirleri, dezenfeksiyon mikroorganizmaları yok eder", 
+      "B) İkisi aynı şeydir",
+      "C) Temizlik daha önemlidir",
+      "D) Dezenfeksiyon daha hızlıdır"
+    ],
+    "dogru": "A"
+  },
+  {
+    "soru": "Eldiven kullanımının en büyük riski nedir?",
+    "secenekler": [
+      "A) Pahalı olması",
+      "B) Alerji yapması",
+      "C) Mikroorganizma üremesi için ideal ortam olması", 
+      "D) Rahatsız etmesi"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Hangi durumda personel işe gelmemelidir?",
+    "secenekler": [
+      "A) Hafif baş ağrısı",
+      "B) Burun akıntısı", 
+      "C) Ateş ve ishal",
+      "D) Yorgunluk"
+    ],
+    "dogru": "C"
+  },
+  {
+    "soru": "Bakteri çoğalmasını tamamen durduran sıcaklık nedir?",
+    "secenekler": [
+      "A) 0°C",
+      "B) 5°C",
+      "C) 60°C",
+      "D) 75°C"
+    ],
+    "dogru": "D"
+  },
+  {
+    "soru": "Anafilaksi durumunda ilk yapılacak nedir?",
+    "secenekler": [
+      "A) Su içirmek",
+      "B) Epinefrin oto-enjektör uygulamak", 
+      "C) Yatırmak",
+      "D) Ateş ölçmek"
+    ],
+    "dogru": "B"
+  },
+  {
+    "soru": "HACCP'de CCP ne anlama gelir?",
+    "secenekler": [
+      "A) Critical Control Point", 
+      "B) Clean Cooking Process",
+      "C) Chemical Control Procedure",
+      "D) Customer Care Program"
+    ],
+    "dogru": "A"
+  }
+]
